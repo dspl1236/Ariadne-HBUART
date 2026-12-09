@@ -1,0 +1,9 @@
+# flash dumps and console logs contain the unit's VIN and keys: never commit them
+*.bin
+!pcm/fdump
+nor_dump/
+*_dump/
+*.log
+build/
+__pycache__/
+*.pyc
