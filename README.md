@@ -1,7 +1,11 @@
-# PCM 3.1 UART bridge
+# Ariadne-HBUART
 
-Console access to a Porsche PCM 3.1 (Harman Becker, SH7785, QNX 6.3) through its
-debug UART, using a cheap ESP32 board. Includes a tool that pulls the unit's 64 MB NOR
+*Ariadne gave Theseus a thread to find his way out of the labyrinth. This is a serial
+thread out of a Harman Becker head unit that won't boot.*
+
+Console access to Harman Becker SH7785 / QNX 6.3 head units through their debug UART,
+using a cheap ESP32 board. It was built and tested on the Porsche PCM 3.1. The Audi MMI
+3G/3G+ uses the same platform and edge-connector pinout, at 115200 (`~1`). Includes a tool that pulls the unit's 64 MB NOR
 flash over that console. That's useful for units with no working network or USB.
 
 - **`firmware/uart_bridge/`**: an ESP32 (or Teensy) sketch. It passes the PCM's console
