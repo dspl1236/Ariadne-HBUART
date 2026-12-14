@@ -1,14 +1,25 @@
-# Ariadne-HBUART
+<p align="center">
+  <img src="docs/brand/banner.png" alt="Ariadne-HBUART" width="640">
+</p>
 
-*Ariadne gave Theseus a thread to find his way out of the labyrinth. This is a serial
-thread out of a Harman Becker head unit that won't boot.*
+<p align="center"><i>Ariadne gave Theseus a thread to find his way out of the labyrinth.</i><br>
+<b>This is a serial thread out of a Harman Becker head unit that won't boot.</b></p>
+
+<p align="center">
+  <img alt="status" src="https://img.shields.io/badge/status-tested%20on%20PCM%203.1-d4af37">
+  <img alt="bridge" src="https://img.shields.io/badge/bridge-ESP32-b8822e">
+  <img alt="units" src="https://img.shields.io/badge/units-PCM%203.1%20%C2%B7%20MMI%203G%2F3G%2B-e3a35f">
+  <img alt="host" src="https://img.shields.io/badge/host-python%203-7c8aa0">
+</p>
+
+---
 
 Console access to Harman Becker SH7785 / QNX 6.3 head units through their debug UART,
 using a cheap ESP32 board. It was built and tested on the Porsche PCM 3.1. The Audi MMI
 3G/3G+ uses the same platform and edge-connector pinout, at 115200 (`~1`). Includes a tool that pulls the unit's 64 MB NOR
 flash over that console. That's useful for units with no working network or USB.
 
-- **`firmware/uart_bridge/`**: an ESP32 (or Teensy) sketch. It passes the PCM's console
+- **`firmware/uart_bridge/`**: an ESP32 sketch. It passes the PCM's console
   through to USB, can switch speed on the fly, holds RX low to get the IPL `=>` prompt,
   and has an optional relay for bench power-cycling. Wiring guide: `WIRING.html`.
 - **`pcm/fdump.c`**: a 4.8 KB QNX SH4 program. It reads N bytes of a device at an
