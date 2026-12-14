@@ -20,8 +20,8 @@ using a cheap ESP32 board. It was built and tested on the Porsche PCM 3.1. The A
 flash over that console. That's useful for units with no working network or USB.
 
 - **`firmware/uart_bridge/`**: an ESP32 sketch. It passes the PCM's console
-  through to USB, can switch speed on the fly, holds RX low to get the IPL `=>` prompt,
-  and has an optional relay for bench power-cycling. Wiring guide: `WIRING.html`.
+  through to USB, can switch speed on the fly, and holds RX low to get the IPL `=>` prompt.
+  Wiring guide: [`WIRING.md`](firmware/uart_bridge/WIRING.md).
 - **`pcm/fdump.c`**: a 4.8 KB QNX SH4 program. It reads N bytes of a device at an
   offset and sends them framed with a CRC32. It's built without the QNX SDK.
 - **`host/norpull.py`**: a throttled, resumable flash puller. It types `fdump` into the
@@ -45,13 +45,13 @@ The PCM's UART is 3.3 V, 57600 8N1, on the 10-pad gold edge connector on the mai
 | BS pin 5 | PCM RX | 1 kΩ ← GPIO17 (TX) |
 
 LS is the solder side and BS the component side. Pin 5 is the 6th finger counting from GND
-(10, 9, 8, 7, 6, 5). **Never connect the board's 3V3/5V to the PCM.** A relay on GPIO25
-for power-cycling is optional; see the sketch header. The pinout comes from the community
+(10, 9, 8, 7, 6, 5). **Never connect the board's 3V3/5V to the PCM.** The full wiring guide, with
+diagrams and a photo, is [`WIRING.md`](firmware/uart_bridge/WIRING.md). The pinout comes from the community
 repair threads (Rennlist, and the Audi MMI 3G recovery guides, which use the same platform).
 
 ## Flashing the bridge
 
-Arduino IDE or `arduino-cli` with the esp32 core (tested with 4.0.0), board "ESP32 Dev Module".
+Arduino IDE or `arduino-cli` with the esp32 core (tested with 4.0.0 and 3.3.10), board "ESP32 Dev Module".
 If auto-reset into the bootloader fails, hold **BOOT**, tap **EN**, and keep holding BOOT
 for about 2 s. With esptool, the classic ESP32's bootloader goes at **0x1000**, not 0x0:
 
@@ -67,8 +67,8 @@ Open the bridge's USB port at **921600** (the USB side is always 921600; the PCM
 with `~` commands). Type `~s` for the state. Commands:
 
 - `~5`, `~1`, `~2`, `~4`, `~9` set the PCM side to 57600, 115200, 230400, 460800 or 921600;
-- `~i` gets the IPL prompt; `~h` / `~r` hold or release RX;
-- `~c` / `~f` / `~o` power-cycle, turn off or turn on (needs the relay);
+- `~h` / `~r` hold or release RX. For the IPL `=>` prompt: `~h`, switch the PCM off and on,
+  wait about 3 s, `~r`, then press Enter;
 - `~~` sends a literal `~`.
 
 To speed up the console, switch the PCM first and then the bridge:

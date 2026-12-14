@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-label="Edge connector pinout: LS pin 5 is PCM TX, LS pin 10 is GND, BS pin 5 is PCM RX" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">
+<rect width="760" height="300" rx="14" fill="#16161a"/>
+<text x="30" y="34" fill="#ecebe6" font-weight="600" font-size="15">LS (solder side)</text>
+<rect x="30" y="48" width="310" height="72" rx="6" fill="none" stroke="#3a3940"/>
+<rect x="42" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="53" y="138" fill="#a3a29b" text-anchor="middle">1</text>
+<rect x="71" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="82" y="138" fill="#a3a29b" text-anchor="middle">2</text>
+<rect x="100" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="111" y="138" fill="#a3a29b" text-anchor="middle">3</text>
+<rect x="129" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="140" y="138" fill="#a3a29b" text-anchor="middle">4</text>
+<rect x="158" y="58" width="22" height="52" rx="2" fill="#f08c2e"/>
+<text x="169" y="138" fill="#ecebe6" font-weight="700" text-anchor="middle">5</text>
+<rect x="187" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="198" y="138" fill="#a3a29b" text-anchor="middle">6</text>
+<rect x="216" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="227" y="138" fill="#a3a29b" text-anchor="middle">7</text>
+<rect x="245" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="256" y="138" fill="#a3a29b" text-anchor="middle">8</text>
+<rect x="274" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="285" y="138" fill="#a3a29b" text-anchor="middle">9</text>
+<rect x="303" y="58" width="22" height="52" rx="2" fill="#adb5bd"/>
+<text x="314" y="138" fill="#ecebe6" font-weight="700" text-anchor="middle">10</text>
+<text x="420" y="34" fill="#ecebe6" font-weight="600" font-size="15">BS (component side)</text>
+<rect x="420" y="48" width="310" height="72" rx="6" fill="none" stroke="#3a3940"/>
+<rect x="432" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="443" y="138" fill="#a3a29b" text-anchor="middle">1</text>
+<rect x="461" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="472" y="138" fill="#a3a29b" text-anchor="middle">2</text>
+<rect x="490" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="501" y="138" fill="#a3a29b" text-anchor="middle">3</text>
+<rect x="519" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="530" y="138" fill="#a3a29b" text-anchor="middle">4</text>
+<rect x="548" y="58" width="22" height="52" rx="2" fill="#40c057"/>
+<text x="559" y="138" fill="#ecebe6" font-weight="700" text-anchor="middle">5</text>
+<rect x="577" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="588" y="138" fill="#a3a29b" text-anchor="middle">6</text>
+<rect x="606" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="617" y="138" fill="#a3a29b" text-anchor="middle">7</text>
+<rect x="635" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="646" y="138" fill="#a3a29b" text-anchor="middle">8</text>
+<rect x="664" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="675" y="138" fill="#a3a29b" text-anchor="middle">9</text>
+<rect x="693" y="58" width="22" height="52" rx="2" fill="#d4af37"/>
+<text x="704" y="138" fill="#a3a29b" text-anchor="middle">10</text>
+<text x="30" y="176" fill="#ecebe6"><tspan font-weight="700" fill="#f08c2e">LS 5 = PCM TX</tspan>  (the PCM talks on this one)</text>
+<text x="30" y="200" fill="#ecebe6"><tspan font-weight="700" fill="#adb5bd">LS 10 = GND</tspan>  (the end finger)</text>
+<text x="420" y="176" fill="#ecebe6"><tspan font-weight="700" fill="#40c057">BS 5 = PCM RX</tspan>  (directly behind LS 5)</text>
+<text x="30" y="240" fill="#a3a29b">Pin 5 is the 6th finger counting from the GND end (10, 9, 8, 7, 6, 5), or the 5th from the other end.</text>
+<text x="30" y="262" fill="#a3a29b">Check with a meter: GND beeps to the chassis.</text>
+<text x="30" y="284" fill="#a3a29b">LS 5 sits at about 3.3 V with the PCM on, and flickers while it boots.</text>
+</svg>
